@@ -10,9 +10,14 @@ You choose them the first time you open the app, and you can change them later i
 - Check that the app is allowed to use Screen Time.
 - Try choosing your delivery apps again.
 
-## I turned on a strict block and want to undo it.
+## I turned on a Strict Block and want to undo it.
 
-A strict block lasts until the time you set is over. Until then, you can add delivery apps but can't remove them.
+There is no way to lift it right away.
+
+- If 24 hours or less are left, it lifts by itself when the time you set is over.
+- If more than 24 hours are left, tap "Schedule unblock" in the Block tab. It lifts 24 hours later. If you change your mind before then, you can cancel it.
+
+During a Strict Block, you can add delivery apps but can't remove them.
 
 ## How do I cancel my subscription?
 
