@@ -56,7 +56,7 @@ The app does not share your information with third parties and does not hire any
 ## 8. Retention and deletion
 
 - Your records stay on your iPhone and in your iCloud until you delete them.
-- In the app, Settings > "Delete all records" removes your records from both your iPhone and iCloud.
+- In the app, Settings > "Delete all records" removes your records from both your iPhone and iCloud. Your coins, the items you bought, and your best game score are kept.
 - Deleting the app removes the data on your iPhone. Records left in iCloud can be removed in Settings > [your name] > iCloud > Manage Account Storage.
 
 ## 9. Your choices
