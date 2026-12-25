@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Effective date: December 18, 2026
+Effective date: December 26, 2026
 
 This policy explains what information the app handles, where it is stored, and how it is used.
 
@@ -17,7 +17,8 @@ This policy explains what information the app handles, where it is stored, and h
 |---|---|---|
 | Amount spent on delivery and number of orders, by date | Your slime's size, history, and stats | Your iPhone, your iCloud |
 | Minutes per day spent in the delivery apps you chose | Deciding when to ask "Did you order?", stats | Your iPhone, your iCloud |
-| Times you turned back at the check-in screen | Stats | Your iPhone |
+| Times you turned back at the check-in screen | Stats | Your iPhone, your iCloud |
+| Coins, items you bought, and your best game score | Dressing up your slime, the jump game | Your iPhone, your iCloud |
 | App settings (slime name, reminder times, block hours, monthly goal, etc.) | Running the app | Your iPhone, some in your iCloud |
 | Subscription status | Unlocking paid features | Your iPhone |
 
